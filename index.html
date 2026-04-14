@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leoni Kussmaul — UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ─── NAV ─── -->
+  <nav id="nav">
+    <a class="nav-logo" href="#" onclick="showView('home')">LK</a>
+    <div class="nav-links">
+      <a href="#" onclick="showView('home'); scrollToWork()">Work</a>
+      <a href="#about">About</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HOME VIEW
+  ════════════════════════════════════════════ -->
+  <div id="view-home" class="view active">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="hero-eyebrow">UX Designer · SAP</p>
+        <h1 class="hero-title">
+          Leoni<br /><em>Kussmaul</em>
+        </h1>
+        <p class="hero-sub">
+          I design products that make complex enterprise software feel effortless —
+          from conversational AI to smart mobile experiences.
+        </p>
+        <a class="btn-scroll" href="#work" onclick="scrollToWork()">
+          <span>Selected Work</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 9l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="hero-deco" aria-hidden="true">
+        <div class="deco-ring deco-ring--1"></div>
+        <div class="deco-ring deco-ring--2"></div>
+        <div class="deco-ring deco-ring--3"></div>
+      </div>
+    </section>
+
+    <!-- Work Grid -->
+    <section id="work" class="work-section">
+      <div class="section-header">
+        <span class="section-label">Selected Work</span>
+        <h2>Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 – OneAI -->
+        <article class="card card--featured" onclick="showProject('oneai')">
+          <div class="card-visual card-visual--oneai">
+            <div class="mockup mockup--chat">
+              <div class="mockup-bar">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup-body">
+                <div class="chat-msg chat-msg--user">How many customers renewed last quarter?</div>
+                <div class="chat-msg chat-msg--ai">
+                  <div class="ai-avatar">AI</div>
+                  <div>Based on your Q3 data, <strong>847 customers</strong> renewed — a 12% increase YoY.</div>
+                </div>
+                <div class="chat-msg chat-msg--user">Summarise key risks for the Acme deal.</div>
+                <div class="chat-msg chat-msg--ai">
+                  <div class="ai-avatar">AI</div>
+                  <div>3 risks identified from deal notes &amp; CRM…</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag--oneai">AI · Enterprise UX</span>
+              <span class="tag tag--year">2024</span>
+            </div>
+            <h3 class="card-title">SAP OneAI<br />Conversational Intelligence</h3>
+            <p class="card-desc">An internal GenAI platform combining a Conversational Assistant and Knowledge Space Manager — turning scattered enterprise data into trusted, actionable answers.</p>
+            <div class="card-stats">
+              <div class="stat"><span class="stat-num">1,700</span><span class="stat-label">Users at launch</span></div>
+              <div class="stat"><span class="stat-num">40%</span><span class="stat-label">Less prep time</span></div>
+              <div class="stat"><span class="stat-num">0</span><span class="stat-label">Critical issues</span></div>
+            </div>
+            <span class="card-link">View Project →</span>
+          </div>
+        </article>
+
+        <!-- Project 2 – OneAccess -->
+        <article class="card" onclick="showProject('oneaccess')">
+          <div class="card-visual card-visual--oneaccess">
+            <div class="mockup mockup--dashboard">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-dashboard-body">
+                <div class="dash-sidebar">
+                  <div class="dash-nav-item dash-nav-item--active"></div>
+                  <div class="dash-nav-item"></div>
+                  <div class="dash-nav-item"></div>
+                  <div class="dash-nav-item"></div>
+                </div>
+                <div class="dash-content">
+                  <div class="dash-row dash-row--wide"></div>
+                  <div class="dash-grid">
+                    <div class="dash-card"></div>
+                    <div class="dash-card"></div>
+                    <div class="dash-card"></div>
+                    <div class="dash-card"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag--oneaccess">Enterprise UX</span>
+              <span class="tag tag--year">2023</span>
+            </div>
+            <h3 class="card-title">SAP OneAccess<br />Intelligent Front Door</h3>
+            <p class="card-desc">A unified access hub designed to reduce navigation friction for SAP's enterprise users — consolidating entitlements, services, and workflows in one intelligent portal.</p>
+            <span class="card-link">View Project →</span>
+          </div>
+        </article>
+
+        <!-- Project 3 – UsersFirst -->
+        <article class="card" onclick="showProject('usersfirst')">
+          <div class="card-visual card-visual--usersfirst">
+            <div class="mockup mockup--playbook">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="playbook-body">
+                <div class="playbook-chapter">
+                  <span class="chapter-num">01</span>
+                  <div class="chapter-lines"><div></div><div></div></div>
+                </div>
+                <div class="playbook-chapter">
+                  <span class="chapter-num">02</span>
+                  <div class="chapter-lines"><div></div><div></div></div>
+                </div>
+                <div class="playbook-chapter">
+                  <span class="chapter-num">03</span>
+                  <div class="chapter-lines"><div></div><div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag--usersfirst">Research-Led UX</span>
+              <span class="tag tag--year">2023</span>
+            </div>
+            <h3 class="card-title">SAP UsersFirst<br />Guided UX Playbook</h3>
+            <p class="card-desc">A structured playbook that guides product teams through user-centred design processes — embedding research practices directly into SAP's development cycles.</p>
+            <span class="card-link">View Project →</span>
+          </div>
+        </article>
+
+        <!-- Project 4 – Triply -->
+        <article class="card" onclick="showProject('triply')">
+          <div class="card-visual card-visual--triply">
+            <div class="mockup mockup--mobile-pair">
+              <div class="mobile-screen mobile-screen--1">
+                <div class="mobile-top-bar"></div>
+                <div class="mobile-map"></div>
+                <div class="mobile-card-strip"></div>
+              </div>
+              <div class="mobile-screen mobile-screen--2">
+                <div class="mobile-top-bar"></div>
+                <div class="mobile-list">
+                  <div class="mobile-list-item"></div>
+                  <div class="mobile-list-item mobile-list-item--sm"></div>
+                  <div class="mobile-list-item"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag--triply">UI · Mobile Design</span>
+              <span class="tag tag--year">2022</span>
+            </div>
+            <h3 class="card-title">Triply<br />Smart Group Travel</h3>
+            <p class="card-desc">A mobile-first travel app designed for groups — making shared itinerary planning, voting, and booking seamless across different tastes and budgets.</p>
+            <span class="card-link">View Project →</span>
+          </div>
+        </article>
+
+        <!-- Project 5 – Letterbond -->
+        <article class="card" onclick="showProject('letterbond')">
+          <div class="card-visual card-visual--letterbond">
+            <div class="mockup mockup--web">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="web-body">
+                <div class="web-hero-strip"></div>
+                <div class="web-content-grid">
+                  <div class="web-block web-block--tall"></div>
+                  <div class="web-block-col">
+                    <div class="web-block"></div>
+                    <div class="web-block"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="tag tag--letterbond">Interaction Design</span>
+              <span class="tag tag--year">2022</span>
+            </div>
+            <h3 class="card-title">Letterbond<br />Redesign</h3>
+            <p class="card-desc">A full interaction design overhaul of Letterbond's digital platform — streamlining the letter-writing experience with improved information architecture and micro-interactions.</p>
+            <span class="card-link">View Project →</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about-section">
+      <div class="about-inner">
+        <div class="about-text">
+          <span class="section-label">About</span>
+          <h2>Designing at the intersection of complexity and clarity.</h2>
+          <p>I'm a UX Designer based in Germany, currently working at SAP on enterprise AI products and internal tooling. I believe great design isn't just about aesthetics — it's about making sophisticated systems feel intuitive.</p>
+          <p>My work spans end-to-end product design: from early-stage research and concept development to high-fidelity prototyping and design systems.</p>
+          <div class="about-tags">
+            <span>UX Research</span>
+            <span>Product Design</span>
+            <span>Design Systems</span>
+            <span>Prototyping</span>
+            <span>AI Products</span>
+            <span>Enterprise Software</span>
+          </div>
+        </div>
+        <div class="about-visual" aria-hidden="true">
+          <div class="about-avatar">
+            <div class="avatar-initials">LK</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Leoni Kussmaul · UX Designer</p>
+      <div class="footer-links">
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:hello@leonikussmaul.com">Email</a>
+      </div>
+    </footer>
+
+  </div><!-- /view-home -->
+
+
+  <!-- ═══════════════════════════════════════════
+       PROJECT VIEWS
+  ════════════════════════════════════════════ -->
+
+  <!-- ─── OneAI ─── -->
+  <div id="view-oneai" class="view view--project">
+    <div class="project-nav">
+      <button class="back-btn" onclick="showView('home')">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13 8H3M7 4l-4 4 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        All Work
+      </button>
+      <span class="project-nav-title">SAP OneAI</span>
+    </div>
+
+    <div class="project-hero project-hero--oneai">
+      <div class="project-hero-content">
+        <div class="project-meta-top">
+          <span class="tag tag--oneai">AI · Enterprise UX</span>
+          <span class="tag tag--year">SAP · 2024</span>
+        </div>
+        <h1>OneAI — Conversational Intelligence</h1>
+        <p class="project-lead">An internal generative AI solution for SAP's customer-facing teams, combining a Conversational Assistant and Space Manager to turn scattered enterprise knowledge into trusted, actionable answers.</p>
+      </div>
+    </div>
+
+    <div class="project-body">
+
+      <div class="project-stats-bar">
+        <div class="pstat">
+          <span class="pstat-num">1,700</span>
+          <span class="pstat-label">Users within 24 hours of launch</span>
+        </div>
+        <div class="pstat">
+          <span class="pstat-num">40%</span>
+          <span class="pstat-label">Reduction in prep time for QBRs</span>
+        </div>
+        <div class="pstat">
+          <span class="pstat-num">0</span>
+          <span class="pstat-label">Critical issues at launch</span>
+        </div>
+        <div class="pstat">
+          <span class="pstat-num">Blueprint</span>
+          <span class="pstat-label">For SAP's Internal GenAI strategy</span>
+        </div>
+      </div>
+
+      <div class="project-section project-section--2col">
+        <div>
+          <span class="section-label">The Challenge</span>
+          <h2>Information buried in silos, answers scattered across tools</h2>
+          <p>SAP's Customer Success Managers, Solution Delivery teams, and post-sales functions were spending enormous time hunting for information across disconnected tools, documents, and SharePoint sites. The knowledge existed — but it wasn't accessible when and where it was needed.</p>
+        </div>
+        <div class="project-quote-block">
+          <blockquote>"We needed to turn scattered enterprise knowledge into actionable answers and workflows — at the speed the business demands."</blockquote>
+        </div>
+      </div>
+
+      <div class="project-section">
+        <span class="section-label">The Solution</span>
+        <h2>Two products, one platform</h2>
+        <div class="feature-grid">
+          <div class="feature-card feature-card--oneai">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z" fill="currentColor"/></svg>
+            </div>
+            <h3>OneAI Assistant</h3>
+            <p>A natural language interface that delivers grounded, context-aware answers, automates routine tasks, and generates content instantly from trusted internal data sources.</p>
+          </div>
+          <div class="feature-card feature-card--oneai">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 6h-2.18c.07-.44.18-.86.18-1a3 3 0 0 0-6 0c0 .14.11.56.18 1H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-1a1 1 0 0 1 1 1c0 .14-.09.46-.18.72L14 7h-2l-.82-.28C11.09 6.46 11 6.14 11 6a1 1 0 0 1 1-1z" fill="currentColor"/></svg>
+            </div>
+            <h3>Space Manager</h3>
+            <p>The knowledge layer where teams create, organise, and manage knowledge spaces, upload documents, integrate SharePoint content, and configure AI models — ensuring compliance, provenance, and control.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-mockup-section">
+        <div class="large-mockup large-mockup--oneai">
+          <div class="lm-bar"><span></span><span></span><span></span></div>
+          <div class="lm-body">
+            <div class="lm-sidebar">
+              <div class="lm-sidebar-logo">OneAI</div>
+              <div class="lm-nav-item lm-nav-item--active">Assistant</div>
+              <div class="lm-nav-item">Spaces</div>
+              <div class="lm-nav-item">History</div>
+              <div class="lm-nav-item">Settings</div>
+            </div>
+            <div class="lm-main">
+              <div class="lm-chat-area">
+                <div class="lm-msg lm-msg--user">Summarise the top 5 risks for Q4 renewals in EMEA</div>
+                <div class="lm-msg lm-msg--ai">
+                  <div class="lm-ai-badge">AI</div>
+                  <div class="lm-msg-content">
+                    <p>Based on your CRM data and deal notes, here are the <strong>top 5 Q4 renewal risks in EMEA</strong>:</p>
+                    <div class="lm-list">
+                      <div class="lm-list-item"><span class="risk-num">1</span>Acme Corp — contract expiry mismatch, 3 open escalations</div>
+                      <div class="lm-list-item"><span class="risk-num">2</span>GlobalTech — budget freeze flagged by CSM in Oct review</div>
+                      <div class="lm-list-item"><span class="risk-num">3</span>Nexus AG — low adoption score (&lt;30%) despite 6-month onboarding</div>
+                    </div>
+                    <div class="lm-source-badge">Sources: 4 documents · CRM sync · Space: EMEA Renewals</div>
+                  </div>
+                </div>
+              </div>
+              <div class="lm-input-bar">
+                <div class="lm-input-field">Ask anything about your accounts…</div>
+                <div class="lm-send-btn">→</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-section">
+        <span class="section-label">Impact</span>
+        <h2>Measurable outcomes from day one</h2>
+        <div class="impact-list">
+          <div class="impact-item">
+            <div class="impact-dot impact-dot--green"></div>
+            <p>Faster information retrieval and decision-making across Customer Success teams</p>
+          </div>
+          <div class="impact-item">
+            <div class="impact-dot impact-dot--green"></div>
+            <p>Reduced manual documentation and repetitive work with AI-assisted generation</p>
+          </div>
+          <div class="impact-item">
+            <div class="impact-dot impact-dot--green"></div>
+            <p>Trusted, explainable answers with clear provenance — critical for enterprise adoption</p>
+          </div>
+          <div class="impact-item">
+            <div class="impact-dot impact-dot--green"></div>
+            <p>Personalised collaboration across teams and projects through scoped knowledge spaces</p>
+          </div>
+          <div class="impact-item">
+            <div class="impact-dot impact-dot--green"></div>
+            <p>Became the <strong>blueprint for SAP's internal GenAI strategy</strong>, informing broader platform direction</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="project-next" onclick="showProject('oneaccess')">
+      <span>Next Project</span>
+      <h3>SAP OneAccess — Intelligent Front Door →</h3>
+    </div>
+  </div>
+
+
+  <!-- ─── OneAccess ─── -->
+  <div id="view-oneaccess" class="view view--project">
+    <div class="project-nav">
+      <button class="back-btn" onclick="showView('home')">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13 8H3M7 4l-4 4 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        All Work
+      </button>
+      <span class="project-nav-title">SAP OneAccess</span>
+    </div>
+    <div class="project-hero project-hero--oneaccess">
+      <div class="project-hero-content">
+        <div class="project-meta-top">
+          <span class="tag tag--oneaccess">Enterprise UX</span>
+          <span class="tag tag--year">SAP · 2023</span>
+        </div>
+        <h1>OneAccess — Intelligent Front Door</h1>
+        <p class="project-lead">A unified access and navigation hub for SAP's enterprise ecosystem — consolidating entitlements, services, and daily workflows behind a single, intelligent entry point.</p>
+      </div>
+    </div>
+    <div class="project-body">
+      <div class="coming-soon-block">
+        <div class="cs-icon">📐</div>
+        <h3>Case study coming soon</h3>
+        <p>Full project details are being prepared. Check back shortly.</p>
+      </div>
+    </div>
+    <div class="project-next" onclick="showProject('usersfirst')">
+      <span>Next Project</span>
+      <h3>SAP UsersFirst — Guided UX Playbook →</h3>
+    </div>
+  </div>
+
+
+  <!-- ─── UsersFirst ─── -->
+  <div id="view-usersfirst" class="view view--project">
+    <div class="project-nav">
+      <button class="back-btn" onclick="showView('home')">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13 8H3M7 4l-4 4 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        All Work
+      </button>
+      <span class="project-nav-title">SAP UsersFirst</span>
+    </div>
+    <div class="project-hero project-hero--usersfirst">
+      <div class="project-hero-content">
+        <div class="project-meta-top">
+          <span class="tag tag--usersfirst">Research-Led UX</span>
+          <span class="tag tag--year">SAP · 2023</span>
+        </div>
+        <h1>UsersFirst — Guided UX Playbook</h1>
+        <p class="project-lead">A structured design playbook that guides SAP product teams through user-centred processes — embedding research practices directly into development cycles.</p>
+      </div>
+    </div>
+    <div class="project-body">
+      <div class="coming-soon-block">
+        <div class="cs-icon">📋</div>
+        <h3>Case study coming soon</h3>
+        <p>Full project details are being prepared. Check back shortly.</p>
+      </div>
+    </div>
+    <div class="project-next" onclick="showProject('triply')">
+      <span>Next Project</span>
+      <h3>Triply — Smart Group Travel →</h3>
+    </div>
+  </div>
+
+
+  <!-- ─── Triply ─── -->
+  <div id="view-triply" class="view view--project">
+    <div class="project-nav">
+      <button class="back-btn" onclick="showView('home')">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13 8H3M7 4l-4 4 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        All Work
+      </button>
+      <span class="project-nav-title">Triply</span>
+    </div>
+    <div class="project-hero project-hero--triply">
+      <div class="project-hero-content">
+        <div class="project-meta-top">
+          <span class="tag tag--triply">UI · Mobile Design</span>
+          <span class="tag tag--year">2022</span>
+        </div>
+        <h1>Triply — Smart Group Travel</h1>
+        <p class="project-lead">A mobile-first travel app designed for groups — making shared itinerary planning, voting, and booking seamless across different tastes and budgets.</p>
+      </div>
+    </div>
+    <div class="project-body">
+      <div class="coming-soon-block">
+        <div class="cs-icon">✈️</div>
+        <h3>Case study coming soon</h3>
+        <p>Full project details are being prepared. Check back shortly.</p>
+      </div>
+    </div>
+    <div class="project-next" onclick="showProject('letterbond')">
+      <span>Next Project</span>
+      <h3>Letterbond — Redesign →</h3>
+    </div>
+  </div>
+
+
+  <!-- ─── Letterbond ─── -->
+  <div id="view-letterbond" class="view view--project">
+    <div class="project-nav">
+      <button class="back-btn" onclick="showView('home')">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13 8H3M7 4l-4 4 4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        All Work
+      </button>
+      <span class="project-nav-title">Letterbond</span>
+    </div>
+    <div class="project-hero project-hero--letterbond">
+      <div class="project-hero-content">
+        <div class="project-meta-top">
+          <span class="tag tag--letterbond">Interaction Design</span>
+          <span class="tag tag--year">UCL · 2022</span>
+        </div>
+        <h1>Letterbond — Redesign</h1>
+        <p class="project-lead">A full interaction design overhaul of Letterbond's digital platform — improving information architecture, navigation flow, and micro-interactions for a richer writing experience.</p>
+      </div>
+    </div>
+    <div class="project-body">
+      <div class="coming-soon-block">
+        <div class="cs-icon">✉️</div>
+        <h3>Case study coming soon</h3>
+        <p>Full project details are being prepared. Check back shortly.</p>
+      </div>
+    </div>
+    <div class="project-next" onclick="showProject('oneai')">
+      <span>Back to first</span>
+      <h3>SAP OneAI — Conversational Intelligence →</h3>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
